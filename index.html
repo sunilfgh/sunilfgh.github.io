@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analyst Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --text-light: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.92));
+            color: white;
+            padding : 60px 20px;
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            flex-shrink: 0;
+        }
+
+        .hero-text {
+            text-align: left;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 0 0 20px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Titles */
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Skills Badges */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-badge {
+            background-color: #e2e8f0;
+            color: var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Project Cards Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-right: 5px;
+            margin-bottom: 10px;
+        }
+
+        .project-links {
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 14px;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            margin-right: 10px;
+            transition: background 0.3s;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Certificates Section */
+        .cert-card {
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="hero-content">
+            <img src="inggh.png" alt="Sunil kumar Dubey profile avatar" class="avatar">
+            <div class="hero-text">
+                <h1>Sunil kumar Dubey</h1>
+                <p>Business Data Analyst | SQL | Excel | Python | Power BI | Data Visualization</p>
+                <div class="social-links">
+                    <a href="https://github.com/sunilfgh" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sunil-kumar-dubey" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=your.sunil.dubey44@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Results-driven Business Data Analyst proficient in SQL, Python, Advanced Excel, and Power BI. I bridge the gap between raw data and business operations by translating analytics into strategic insights. Experienced in exploratory data analysis (EDA), KPI tracking, and interactive dashboarding to solve real-world business challenges.</p>
+            
+            <div class="skills-grid">
+                <span class="skill-badge">SQL (MySQL)</span>
+                <span class="skill-badge">Python (Pandas, NumPy)</span>
+                <span class="skill-badge">Power BI</span>
+                <span class="skill-badge">Tableau</span>
+                <span class="skill-badge">Excel (Pivot Tables, VLOOKUP)</span>
+                <span class="skill-badge">Exploratory Data Analysis</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+              <!--
+                Project 1: IBM Certificate Capstone
+                <div class="project-card">
+                    <div>
+                        <span class="tag">IBM Capstone</span><span class="tag">Python</span><span class="tag">SQL</span>
+                        <h3>IBM Data Analytics Capstone Project</h3>
+                        <p>Analyzed tech industry employment and skills data using web scraping, SQL, Python, and dynamic dashboards to uncover emerging technology trends and salary insights.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/ibm-capstone-repo" class="btn" target="_blank">GitHub Code</a>
+                        <a href="#" class="btn btn-outline" target="_blank">View Report</a>
+                    </div>
+                </div>
+            -->
+                <!-- Project 2: Sales Analysis -->
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>
+                        <h3>Hr Payroll audit Report</h3>
+                        <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Hr Payroll Data</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Hr-Payroll" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+
+                <!-- Project 3: Python EDA -->
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>
+                        <h3>Inventory Tracking Report</h3>
+                       <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Inventory Tracking Report</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Inventory-tracking-report" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>
+                        <h3>Healthcare Billing Project</h3>
+                        <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Healthcare Billing Report</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Healthcare-billing-Report" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>                       <h3>Financial Expenses Analysis</h3>
+                        <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Financial Expenses Report</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Financial-Expenses-Analysis" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>                        <h3>Ecom supply chain logistics</h3>
+                        <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Ecom supply chain logistics</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/ecom_supply_chain_logistics" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <span class="tag">Microsoft Excel</span><span class="tag">Data Cleaning</span>
+                        <h3>Dirty Customer sales data</h3>
+                        <p>Removing Duplicate Data , Missing values , Spelling error using Microsoft Excel for Analyze Dirty Customer sales data</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Dirty-customer-sales-data" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                    -->
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div>
+                        <span class="tag">Sql</span><span class="tag">Data Cleaning</span>
+                        <h3>Smart-meter-sql-analysis</h3>
+                        <p>Smart Meter SQL Analysis is a data analysis project using SQL to explore electricity consumption patterns, peak usage hours, customer/meter trends, and billing or load anomalies from smart meter data. It demonstrates data cleaning, aggregation, time-based analysis, and actionable insights for utility monitoring and demand management</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/smart-meter-SQL-analysis" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div>
+                        <span class="tag">Python</span><span class="tag">Data Cleaning</span>
+                        <h3>Smart-meter-python-cleaning</h3>
+                        <p>Smart Meter Python Cleaning is a data preprocessing and cleaning project in Python (using Pandas and NumPy) that prepares raw electricity smart meter data for reliable analysis and SQL/BI reporting by fixing timestamps, handling missing or duplicate readings, removing invalid values, and standardizing columns</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/smart-meter-python-cleaning" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                        -->
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div>
+                        <span class="tag">Power BI</span><span class="tag">Data Cleaning</span>
+                        <h3>Smart Meter / AMI Analytics Dashboard   </h3>
+                        <p>Interactive Power BI dashboard to track meter communication health, non-communicating meters
+  (<code>Non Comm Meters</code> DAX measure), feeder-wise consumption (kWh), hourly load (kW),
+  and consumer billing (INR) with dynamic feeder filtering</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sunilfgh/Smart_Meter_AMI_Dashboard" class="btn" target="_blank">GitHub</a>
+                        <!--
+                        <a href="#" class="btn btn-outline" target="_blank">Data Cleaning</a>
+                    -->
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <div class="cert-card">
+                <h3>IBM Data Analyst Professional Certificate</h3>
+                <p>Coursera / IBM - Issued [2026]</p>
+                <small>Skills: SQL, Python, IBM Cognos, Web Scraping, Data Visualization</small>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sunil Kumar Dubey Business Data Analyst</p>
+    </footer>
+
+</body>
+</html>
