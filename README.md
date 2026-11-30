@@ -43,6 +43,4 @@ The portfolio showcases end-to-end data cleaning, SQL querying, Python preproces
 ## 📁 Website Repository Structure
 ```text
 ├── index.html          # Main portfolio landing page
-├── style.css           # Custom styling and layout (if separate)
-├── assets/             # Project thumbnails, icons, and resume/files (optional)
 └── README.md           # Repository documentation
